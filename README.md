@@ -2,7 +2,7 @@
 
 **Data & Business Analytics | Finance & FinTech Background**
 
-[LinkedIn](https://www.linkedin.com/in/akif-başeğmez-28153718a/) · [Tableau Dashboards](#featured-projects) · Istanbul, Türkiye
+[LinkedIn](https://www.linkedin.com/in/akifbasegmez) · [Tableau Dashboards](#featured-projects) · Istanbul, Türkiye
 
 ## About Me
 
@@ -70,4 +70,4 @@ Evaluated subscription conversion using event-level data, a two-proportion z-tes
 
 Open to opportunities in data analytics, business analytics, reporting and product analytics.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/akif-başeğmez-28153718a/)
+[Connect on LinkedIn](https://www.linkedin.com/in/akifbasegmez)
